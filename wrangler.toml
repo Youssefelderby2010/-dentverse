@@ -1,12 +1,12 @@
-"$schema" = "./node_modules/wrangler/config-schema.json"
+"\$schema" = "./node_modules/wrangler/config-schema.json"
 name = "dentverse"
 compatibility_date = "2026-12-14"
 pages_build_output_dir = "./dist"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "dentverse-db"
-database_id = "7948d0bb-7fd7-4fc6-8fd5-9690a5f26a5d"
+database_name = "dentverse5020"
+database_id = "66294c8f-1542-4dfe-90a9-61860ddf176b"
 migrations_dir = "migrations"
 
 [vars]
@@ -20,6 +20,6 @@ vars = { APP_ENV = "preview", STORAGE_MODE = "unconfigured", DEFAULT_LOCALE = "a
 
 [[env.preview.d1_databases]]
 binding = "DB"
-database_name = "dentverse-db"
-database_id = "7948d0bb-7fd7-4fc6-8fd5-9690a5f26a5d"
+database_name = "dentverse5020"
+database_id = "66294c8f-1542-4dfe-90a9-61860ddf176b"
 migrations_dir = "migrations"
