@@ -1,0 +1,16 @@
+"$schema" = "./node_modules/wrangler/config-schema.json"
+name = "dentverse"
+compatibility_date = "2026-12-14"
+pages_build_output_dir = "./dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dentverse-db"
+database_id = "7948d0bb-7fd7-4fc6-8fd5-9690a5f26a5d"
+migrations_dir = "migrations"
+
+[vars]
+APP_ENV = "production"
+STORAGE_MODE = "unconfigured"
+DEFAULT_LOCALE = "ar"
+DEFAULT_TIMEZONE = "Africa/Cairo"
